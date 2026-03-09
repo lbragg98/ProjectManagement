@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "Alex",
+    "email": "alex.new@example.com",
+    "project_ids": [
+      1
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Alex",
+    "email": "alex@example.com",
+    "project_ids": []
+  }
+]

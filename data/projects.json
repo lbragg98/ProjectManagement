@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "title": "Final App v2",
+    "description": "Semester project",
+    "due_date": "2026-04-15",
+    "user_id": 1,
+    "task_ids": [
+      1
+    ]
+  }
+]
